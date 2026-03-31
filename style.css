@@ -1,0 +1,91 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+
+    margin: 0;
+    padding: 0;
+
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-top: 10px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: blueviolet;
+}
+
+.confirm-box {
+    position: fixed;
+    bottom: 120px;  
+    left: 50%;
+    transform: translate(-50%, 100%);
+    
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    
+    text-align: center;
+    z-index: 1000;
+
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+.hidden {
+    display: none;
+}
+.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
